@@ -132,8 +132,8 @@ Note that npScarf is running, now we need to start japsaJSON to convert the Kp13
 ### Using japsaJSON
 japsaJSON will start a file watcher that will monitor the `input` director for changes to files with the pattern `*.out.japsa`. If such a change is detected japsaJSON will read the `*.out.japsa` output and produce a `assembly.json`.
 
-japsaJSON can be run from bash using `java -jar japsaJSON.jar i /home/yourusername/data o /home/yourusername/npDash'.
-This allow japsaJSON access to the output data at `/home/yourusername/data/` and will create/overwrite the `assembly.json` file at `/home/yourusername/npDash/.
+japsaJSON can be run from bash using `java -jar japsaJSON.jar i /home/yourusername/data o /home/yourusername/npDash`.
+This allow japsaJSON access to the output data at `/home/yourusername/data/` and will create/overwrite the `assembly.json` file at `/home/yourusername/npDash/`.
 
 ## Node.js server setup.
 At this point the toolchain looks like this: npScarf > japsaJSON`.
